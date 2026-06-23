@@ -1,0 +1,77 @@
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-family="'DejaVu Sans', sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#15203A"/>
+      <stop offset="55%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#070A14"/>
+    </radialGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6C453"/><stop offset="100%" stop-color="#F2A93B"/>
+    </linearGradient>
+    <style>
+      .label{ fill:#56D8C9; font-weight:700; font-size:21px; letter-spacing:3px; }
+      .muted{ fill:#9AA6BC; font-weight:400; }
+      .body{ fill:#AEB9CC; font-weight:400; }
+      .ctitle{ fill:#F4F7FB; font-weight:700; font-size:31px; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <!-- HEADER -->
+  <rect x="789" y="58" width="13" height="13" fill="#56D8C9" transform="rotate(45 795 64)"/>
+  <text x="800" y="128" text-anchor="middle" fill="#F4F7FB" font-weight="800" font-size="66" letter-spacing="-1">Pitchwright</text>
+  <rect x="700" y="150" width="200" height="5" rx="2.5" fill="#5B8DEF"/>
+  <text x="800" y="200" text-anchor="middle" class="muted" font-size="24">A structured context folder (ICM) that guides an AI to turn your project into an NSF research pitch.</text>
+
+  <!-- KEY IDEA BAND -->
+  <rect x="80" y="236" width="1440" height="132" rx="18" fill="#0F1A2C" stroke="#234056" stroke-width="1.5"/>
+  <rect x="80" y="236" width="9" height="132" rx="4" fill="#56D8C9"/>
+  <text x="118" y="282" class="label">THE KEY IDEA</text>
+  <text x="118" y="322" fill="#E7ECF4" font-size="25">This grant funds open research questions &#8212; not finished products. The hard part is finding the</text>
+  <text x="118" y="354" fill="#E7ECF4" font-size="25">real question hiding inside working software and writing it the way NSF asks. That&#8217;s what Pitchwright does.</text>
+
+  <!-- HOW IT WORKS -->
+  <text x="80" y="430" class="label">HOW IT WORKS &#8212; INSIDE YOUR AI</text>
+
+  <!-- step 1 -->
+  <rect x="80" y="452" width="460" height="250" rx="18" fill="#0E1626" stroke="#1E2A45" stroke-width="1.5"/>
+  <circle cx="128" cy="502" r="26" fill="#5B8DEF"/>
+  <text x="128" y="512" text-anchor="middle" fill="#0A0E1A" font-weight="800" font-size="28">1</text>
+  <text x="110" y="582" class="ctitle">Describe your project</text>
+  <text x="110" y="626" class="body" font-size="23">What you built, and what</text>
+  <text x="110" y="656" class="body" font-size="23">already works today &#8212; code,</text>
+  <text x="110" y="686" class="body" font-size="23">tests, or a demo.</text>
+
+  <!-- step 2 -->
+  <rect x="570" y="452" width="460" height="250" rx="18" fill="#0E1626" stroke="#1E2A45" stroke-width="1.5"/>
+  <circle cx="618" cy="502" r="26" fill="#56D8C9"/>
+  <text x="618" y="512" text-anchor="middle" fill="#0A0E1A" font-weight="800" font-size="28">2</text>
+  <text x="600" y="582" class="ctitle">Search for the question</text>
+  <text x="600" y="626" class="body" font-size="23">Searches your project for the</text>
+  <text x="600" y="656" class="body" font-size="23">open research question, then</text>
+  <text x="600" y="686" class="body" font-size="23">frames it the way NSF asks.</text>
+
+  <!-- step 3 -->
+  <rect x="1060" y="452" width="460" height="250" rx="18" fill="#1A1606" stroke="#4A3B1C" stroke-width="1.5"/>
+  <circle cx="1108" cy="502" r="26" fill="url(#amber)"/>
+  <text x="1108" y="512" text-anchor="middle" fill="#0A0E1A" font-weight="800" font-size="28">3</text>
+  <text x="1090" y="582" class="ctitle">Get the pitch</text>
+  <text x="1090" y="626" class="body" font-size="23">A complete four-field pitch,</text>
+  <text x="1090" y="656" class="body" font-size="23">each part under its character</text>
+  <text x="1090" y="686" class="body" font-size="23">limit, ready to paste in.</text>
+
+  <!-- BOTTOM INFO -->
+  <rect x="80" y="730" width="700" height="118" rx="16" fill="#0C1422" stroke="#1A2740" stroke-width="1.5"/>
+  <text x="112" y="772" class="label" font-size="19">WHAT&#8217;S IN THE FOLDER</text>
+  <text x="112" y="806" class="body" font-size="22">Six files &#8212; an identity, the rules, worked examples, a</text>
+  <text x="112" y="834" class="body" font-size="22">step-by-step workflow, a reference library, and a README.</text>
+
+  <rect x="820" y="730" width="700" height="118" rx="16" fill="#0C1422" stroke="#1A2740" stroke-width="1.5"/>
+  <text x="852" y="772" class="label" font-size="19">WHAT IT&#8217;S BUILT ON</text>
+  <text x="852" y="806" class="body" font-size="22">Researched NSF criteria &#8212; what the four fields require,</text>
+  <text x="852" y="834" class="body" font-size="22">and where applicants most often over- or under-shoot.</text>
+
+  <!-- FOOTER -->
+  <text x="800" y="884" text-anchor="middle" fill="#7E8CA3" font-size="22">github.com/mrcord77/pitchwright</text>
+</svg>
